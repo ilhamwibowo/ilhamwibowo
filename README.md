@@ -16,6 +16,6 @@ Here are some ideas to get you started:
 -->
 
 # About Me:
-I am a software engineer mostly doing backend and AI. Using Artificial Intelligence to battle Genuine Stupidity.
+Am Software Engineer
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
